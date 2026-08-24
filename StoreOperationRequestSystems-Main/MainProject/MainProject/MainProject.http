@@ -1,0 +1,41 @@
+@MainProject_HostAddress = http://localhost:5243
+
+### Login
+POST {{MainProject_HostAddress}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "username": "merkez_admin",
+  "password": "123"
+}
+
+### Register
+POST {{MainProject_HostAddress}}/api/Auth/register
+Content-Type: application/json
+
+{
+  "username": "yeni_magaza",
+  "password": "sifre123"
+}
+
+### Users (CenterUser)
+GET {{MainProject_HostAddress}}/api/Auth/users
+Authorization: Bearer {{token}}
+
+### Create ticket (StoreUser)
+POST {{MainProject_HostAddress}}/api/Ticket/create
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "description": "Rafta eksik ürün var",
+  "type": "EksikUrun"
+}
+
+### List tickets
+GET {{MainProject_HostAddress}}/api/Ticket/list?page=1&pageSize=20
+Authorization: Bearer {{token}}
+
+### Dashboard
+GET {{MainProject_HostAddress}}/api/Ticket/dashboard
+Authorization: Bearer {{token}}

@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F915E8D-FD90-0BCC-41DC-DE74A73AF775}|MainProject\\MainProject.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F915E8D-FD90-0BCC-41DC-DE74A73AF775}|MainProject\\MainProject.csproj|solutionrelative:mainproject\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F915E8D-FD90-0BCC-41DC-DE74A73AF775}|MainProject\\MainProject.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F915E8D-FD90-0BCC-41DC-DE74A73AF775}|MainProject\\MainProject.csproj|solutionrelative:mainproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\enums\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\enums\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0950D57-3216-C58F-6833-4907BA909797}|MainProject.Service\\MainProject.Service.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.service\\concrete\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0950D57-3216-C58F-6833-4907BA909797}|MainProject.Service\\MainProject.Service.csproj|solutionrelative:mainproject.service\\concrete\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\entities\\tickethistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\entities\\tickethistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|c:\\users\\hprkit33\\downloads\\storeoperationrequestsystems-main\\storeoperationrequestsystems-main\\mainproject\\mainproject.repository\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199D2A8F-87E3-36BC-651B-CDCF929BF660}|MainProject.Repository\\MainProject.Repository.csproj|solutionrelative:mainproject.repository\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "MainProject\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "MainProject\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:19:57.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Service\\Concrete\\AuthService.cs",
+              "RelativeDocumentMoniker": "MainProject.Service\\Concrete\\AuthService.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Service\\Concrete\\AuthService.cs",
+              "RelativeToolTip": "MainProject.Service\\Concrete\\AuthService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:19:11.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Enums\\UserRole.cs",
+              "RelativeToolTip": "MainProject.Repository\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:37.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Enums\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Enums\\TicketStatus.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Enums\\TicketStatus.cs",
+              "RelativeToolTip": "MainProject.Repository\\Enums\\TicketStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:36.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\Comment.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Entities\\Comment.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\Comment.cs",
+              "RelativeToolTip": "MainProject.Repository\\Entities\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:31.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\Ticket.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Entities\\Ticket.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\Ticket.cs",
+              "RelativeToolTip": "MainProject.Repository\\Entities\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketHistory.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\TicketHistory.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Entities\\TicketHistory.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\TicketHistory.cs",
+              "RelativeToolTip": "MainProject.Repository\\Entities\\TicketHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:18.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\Entities\\User.cs",
+              "RelativeToolTip": "MainProject.Repository\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:08:13.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MainProject.Repository\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject.Repository\\AppDbContext.cs",
+              "RelativeToolTip": "MainProject.Repository\\AppDbContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:07:05.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MainProject\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HPRKIT33\\Downloads\\StoreOperationRequestSystems-Main\\StoreOperationRequestSystems-Main\\MainProject\\MainProject\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MainProject\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T10:06:44.667Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 809,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
